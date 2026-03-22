@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models (large binary files)
+models/*.pt
+models/magic/*.pt
+
+# Data
+data/raw/
+data/processed/
+*.csv
+
+# Logs
+logs/
+*.log
+
+# Node
+node_modules/
+
+# Cache
+.cache/
+.gradio/
+
+# Claude/Cursor/Roo config (IDE-specific, not project code)
+.claude/
+.cursor/
+.roo/
+.roomodes
+.windsurfrules
+
+# Taskmaster
+.taskmaster/
+tasks.json
+tasks/

@@ -1,0 +1,22 @@
+{
+  "dataset": "synthetic",
+  "n_test_samples": 750,
+  "routing_distribution": {
+    "l1": 579,
+    "l2": 0,
+    "l3": 171
+  },
+  "decision_distribution": {
+    "pass": 525,
+    "mark": 33,
+    "block": 192
+  },
+  "detection_metrics": {
+    "accuracy": 0.956,
+    "precision": 1.0,
+    "recall": 0.8533333333333334,
+    "f1_score": 0.9208633093525179
+  },
+  "magic_final_loss": 0.4884362518787384,
+  "magic_final_auc": 1.0
+}
